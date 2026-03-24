@@ -1,0 +1,106 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es" data-theme="day">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi SmartHome</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+  <h1 class="title">Bienvenido a tu Hogar Inteligente</h1>
+  <button id="themeToggle" class="theme-btn">Cambiar modo</button>
+</header>
+
+<main class="dashboard">
+  <section class="widgets-grid">
+
+    <article class="widget">
+      <img src="/Resourses/temperatura.png" class="widget-img" loading="lazy">
+      <div class="widget-overlay"></div>
+      <h2 class="widget-title">Temperatura</h2>
+      <p class="widget-value">22°C</p>
+    </article>
+
+    <article class="widget">
+      <img src="Resourses/luces.png" class="widget-img" loading="lazy">
+      <div class="widget-overlay"></div>
+      <h2 class="widget-title">Luces</h2>
+      <p class="widget-value">4 encendidas</p>
+    </article>
+
+    <article class="widget">
+      <img src="Resourses/energia.png" class="widget-img" loading="lazy">
+      <div class="widget-overlay"></div>
+      <h2 class="widget-title">Energía</h2>
+      <p class="widget-value">1.8 kWh</p>
+    </article>
+
+    <article class="widget">
+      <img src="Resourses/camaras.png" class="widget-img" loading="lazy">
+      <div class="widget-overlay"></div>
+      <h2 class="widget-title">Cámaras</h2>
+      <p class="widget-value">3 activas</p>
+    </article>
+
+<article class="widget">
+      <img src="Resourses/ventilacion.png" class="widget-img" loading="lazy">
+      <div class="widget-overlay"></div>
+      <h2 class="widget-title">Ventilacion</h2>
+      <p class="widget-value">3 activas</p>
+    </article>
+
+    <article class="widget">
+      <img src="Resourses/puertas.png" class="widget-img" loading="lazy">
+      <div class="widget-overlay"></div>
+      <h2 class="widget-title">Puertas</h2>
+      <p class="widget-value">3 activas</p>
+    </article>
+
+    <article class="widget">
+      <img src="Resourses/alarmas.png" class="widget-img" loading="lazy">
+      <div class="widget-overlay"></div>
+      <h2 class="widget-title">Alarmas</h2>
+      <p class="widget-value">3 activas</p>
+    </article>
+
+    <article class="widget">
+      <img src="Resourses/humedad.png" class="widget-img" loading="lazy">
+      <div class="widget-overlay"></div>
+      <h2 class="widget-title">Humedad</h2>
+      <p class="widget-value">3 activas</p>
+    </article>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Smart Home  Fernando Hernandez</p>
+  <div>
+    <button class="footer-btn">Ayuda</button>
+    <button class="footer-btn">Ajustes</button>
+  </div>
+</footer>
+
+<script>
+const toggle = document.getElementById("themeToggle");
+
+toggle.addEventListener("click", () => {
+  const html = document.documentElement;
+  html.dataset.theme = html.dataset.theme === "day" ? "night" : "day";
+});
+
+// activar widgets
+
+document.querySelectorAll(".widget").forEach(w => {
+  w.addEventListener("click", () => {
+    w.classList.toggle("active");
+  });
+});
+</script>
+
+</body>
+</html>
+
+
